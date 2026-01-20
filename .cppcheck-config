@@ -1,0 +1,9 @@
+--std=c99
+--language=c
+--enable=all
+--inconclusive
+--suppress=missingIncludeSystem
+--suppress=unusedFunction
+--platform=unix64
+-Iinclude
+-Isource

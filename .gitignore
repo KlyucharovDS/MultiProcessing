@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+.vscode/
+*.log
+build/
+*.in
+*.out

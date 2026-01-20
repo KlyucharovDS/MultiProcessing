@@ -1,0 +1,6 @@
+-Iinclude
+-Isource
+-Ithird_party/unity
+-Ithird_party/fff
+-D_GNU_SOURCE
+-Wall
